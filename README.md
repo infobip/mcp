@@ -174,7 +174,7 @@ Choose the right messaging MCP server for your use case. Each server exposes a d
   | **Template management** | — | — | ✅ | ✅ | ✅ | — | — | — | — |
   | **Sender management** | — | — | — | — | ✅ | — | — | — | — |
   | **Push app management** | — | — | — | — | — | — | — | — | ✅ |
-  | **Delivery reports (DLR)** | ✅ planned | ✅ | ✅ | — | ✅ | ✅ | — | ✅ | ✅ |
+  | **Delivery reports (DLR)** | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | ✅ | ✅ |
   | **Message logs** | — | ✅ | ✅ | — | ✅ | ✅ | ✅ | ✅ | ✅ |
   | **Scheduling** | — | ✅ | — | — | — | — | ✅ | — | — |
   | **Bulk / batch sending** | — | ✅ | — | — | — | — | ✅ | ✅ | ✅ |
